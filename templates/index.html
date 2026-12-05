@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fake Internship Certificate Detector</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Fake Internship Certificate Detector</h1>
+    <p class="subtitle">Upload a certificate (PNG / JPG / WEBP / PDF) to check whether it looks genuine, altered, or AI-generated.</p>
+
+    <form id="upload-form">
+      <input type="file" id="certificate" name="certificate" accept=".png,.jpg,.jpeg,.webp,.pdf" required>
+      <button type="submit" id="submit-btn">Analyze Certificate</button>
+    </form>
+
+    <div id="loading" class="hidden">Analyzing... this can take a few seconds.</div>
+
+    <div id="result" class="hidden">
+      <h2 id="verdict-label"></h2>
+      <p id="confidence"></p>
+      <p id="summary"></p>
+
+      <h3>Signal Breakdown</h3>
+      <div id="signals"></div>
+    </div>
+
+    <div id="error" class="hidden error-box"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

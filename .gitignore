@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+uploads/*
+!uploads/.gitkeep
+*.exe
+Tesseract-OCR/
+.DS_Store
+.vscode/
