@@ -66,8 +66,8 @@ Only needed for image-only PDFs. Image files (PNG/JPG/WEBP) work without it.
 ### 3. Install and run
 
 ```bash
-git clone https://github.com/<your-username>/fake-internship-certificate-detector.git
-cd fake-internship-certificate-detector
+git clone https://github.com/pujithapujitha779-create/Fake-Internship-Certificate-Detector-.git
+cd Fake-Internship-Certificate-Detector-
 
 python -m venv venv
 venv\Scripts\activate          # Windows  (Linux/macOS: source venv/bin/activate)
